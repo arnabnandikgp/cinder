@@ -56,11 +56,22 @@ Merge does not close an unmet qualification criterion.
 
 ## Current handoff
 
-Updated 2026-11-07. Current scope is consolidating the active product into the
-normal `cinder` checkout after the completed `main` promotion. The implemented
-stack and documentation consolidation are merged; the proposed local
-precision/funding correction has not started. No financial-policy change,
-frontend integration, live request or AWS run is part of this migration.
+Updated 2026-12-07. Current scope is documentation-only contributor navigation
+in [PR #93](https://github.com/arnabnandikgp/cinder/pull/93). The
+[README repository map](../../README.md#repository-layout) links the financial
+core, journal, adapters, API/SDK, enclave application, transport and custody
+program directly to their code. The map was introduced at
+`fdaaf8655764507903bcdfd562661ea801cd06b6`, based on merged `main` at
+`a9e286c3a34ebf4c2e315f4b9dda0f7ddde6058f`.
+
+Verification: pinned Node 24.21.0 `node scripts/check.mjs --group=contracts`
+passes all 103 tests without failures or skips; phase/link and workspace guards
+and `git diff --check` pass. The removed local Node runtime required an isolated,
+checksum-verified official archive for these checks; global tools were unchanged.
+Hosted CI and review outcomes are recorded on the linked PR.
+Workspace consolidation is complete. The proposed local precision/funding
+correction remains unstarted; this change advances no financial or hardware
+qualification.
 
 Implementation stack #83/#84/#86/#87/#88 is merged at
 `fd7014bd9dd1d394c735d6da567318282fdc46c7`. Each exact head passed all eight

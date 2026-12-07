@@ -52,6 +52,7 @@ merged implementation is not production qualification.
 | [Private SDK](clients/private/README.md) | Client authentication, channels and operation semantics |
 | [Contributor guide](AGENTS.md) | Repository boundaries and implementation safeguards |
 
+<a id="repository-layout"></a>
 ## Repository layout
 
 | Component | Code | Responsibility |
