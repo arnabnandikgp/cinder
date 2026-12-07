@@ -52,6 +52,18 @@ merged implementation is not production qualification.
 | [Private SDK](clients/private/README.md) | Client authentication, channels and operation semantics |
 | [Contributor guide](AGENTS.md) | Repository boundaries and implementation safeguards |
 
+## Repository layout
+
+| Component | Code | Responsibility |
+| --- | --- | --- |
+| Financial core | [crates/kernel](crates/kernel/) | Exact accounting, margin, funding, liquidation and ADL |
+| Durable ledger | [crates/journal](crates/journal/) | Atomic postings, reservations, encrypted persistence and replay |
+| Venue adapters | [crates/pacifica](crates/pacifica/), [crates/bulk](crates/bulk/) | Native request signing, observations and execution |
+| Private API and SDK | [crates/api](crates/api/), [clients/private](clients/private/) | Owner/agent permissions, signed commands and private account access |
+| Enclave application | [crates/service](crates/service/) | Startup, execution-unit workers and financial coordination |
+| Confidential transport | [crates/web-channel](crates/web-channel/), [services/web-relay](services/web-relay/), [tools/web-channel](tools/web-channel/) | Shared Noise channel, opaque relay and WASM client bindings |
+| Solana custody and recovery | [programs/cinder-vault](programs/cinder-vault/), [clients/vault](clients/vault/) | Escrow batches, constrained payouts, recovery claims and program client |
+
 ## Local development
 
 Use Rust **1.97.1**, Node **24.21.0**, a C compiler and OpenSSL **3** development
