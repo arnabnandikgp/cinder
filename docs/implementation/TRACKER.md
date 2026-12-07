@@ -60,7 +60,8 @@ Updated 2026-12-07. Current scope is documentation-only contributor navigation
 in [PR #93](https://github.com/arnabnandikgp/cinder/pull/93). The
 [README repository map](../../README.md#repository-layout) links the financial
 core, journal, adapters, API/SDK, enclave application, transport and custody
-program directly to their code. The map was introduced at
+program directly to their code. It distinguishes kernel close-allocation economics
+from journal liquidation policy/preparation. The map was introduced at
 `fdaaf8655764507903bcdfd562661ea801cd06b6`, based on merged `main` at
 `a9e286c3a34ebf4c2e315f4b9dda0f7ddde6058f`.
 

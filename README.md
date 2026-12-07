@@ -57,8 +57,8 @@ merged implementation is not production qualification.
 
 | Component | Code | Responsibility |
 | --- | --- | --- |
-| Financial core | [crates/kernel](crates/kernel/) | Exact accounting, margin, funding, liquidation and ADL |
-| Durable ledger | [crates/journal](crates/journal/) | Atomic postings, reservations, encrypted persistence and replay |
+| Financial core | [crates/kernel](crates/kernel/) | Exact accounting, margin, funding, close-allocation economics and ADL |
+| Durable ledger | [crates/journal](crates/journal/) | Atomic postings, reservations, [liquidation policy/preparation](crates/journal/src/liquidation.rs), encrypted persistence and replay |
 | Venue adapters | [crates/pacifica](crates/pacifica/), [crates/bulk](crates/bulk/) | Native request signing, observations and execution |
 | Private API and SDK | [crates/api](crates/api/), [clients/private](clients/private/) | Owner/agent permissions, signed commands and private account access |
 | Enclave application | [crates/service](crates/service/) | Startup, execution-unit workers and financial coordination |
